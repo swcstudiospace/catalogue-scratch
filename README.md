@@ -8,3 +8,7 @@ Scratch surface for Muse Code Actions catalogue proofs (.github Upgrade Programm
   `calc.js` (`add` mishandles negative operands); `node fixture/test.js`
   fails until the bug is fixed. Used by the Muse Bug Fix proof.
 - `version.txt` + `CHANGELOG.md` — the Version-Law Enforcement fixture.
+
+## Decision
+
+The fixture project uses plain Node.js with zero dependencies, so proofs run with no install step.
