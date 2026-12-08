@@ -4,6 +4,7 @@ on:
 permissions:
   contents: read
   issues: write
+  actions: read
 jobs:
   proof:
     uses: swcstudiospace/.github/.github/workflows/cost-usage-anomaly.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5

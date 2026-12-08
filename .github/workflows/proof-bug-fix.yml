@@ -5,7 +5,7 @@ on:
       issue-number:
         description: "Bug issue number"
         required: true
-        type: number
+        type: string
 permissions:
   contents: write
   pull-requests: write
@@ -14,7 +14,7 @@ jobs:
   proof:
     uses: swcstudiospace/.github/.github/workflows/muse-bug-fix.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
     with:
-      issue-number: ${{ inputs.issue-number }}
+      issue-number: ${{ fromJSON(inputs.issue-number) }}
       test-command: "node fixture/test.js"
       maintainer-confirmed: true
     secrets:

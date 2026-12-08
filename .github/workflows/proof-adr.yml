@@ -5,14 +5,15 @@ on:
       pr-number:
         description: "Merged decision PR number"
         required: true
-        type: number
+        type: string
 permissions:
   contents: write
   pull-requests: write
+  issues: read
 jobs:
   proof:
     uses: swcstudiospace/.github/.github/workflows/adr-drafter.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
     with:
-      pr-number: ${{ inputs.pr-number }}
+      pr-number: ${{ fromJSON(inputs.pr-number) }}
     secrets:
       MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}

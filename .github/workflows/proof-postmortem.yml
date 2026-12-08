@@ -5,15 +5,15 @@ on:
       issue-number:
         description: "Closed incident issue number"
         required: true
-        type: number
+        type: string
 permissions:
   contents: write
   pull-requests: write
-  issues: read
+  issues: write
 jobs:
   proof:
     uses: swcstudiospace/.github/.github/workflows/postmortem-drafter.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
     with:
-      issue-number: ${{ inputs.issue-number }}
+      issue-number: ${{ fromJSON(inputs.issue-number) }}
     secrets:
       MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}
