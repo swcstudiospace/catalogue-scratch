@@ -1,0 +1,13 @@
+name: Proof - cost-usage-anomaly
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/cost-usage-anomaly.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
+    with:
+      days: 7
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}

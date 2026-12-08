@@ -1,0 +1,13 @@
+name: Proof - version-law-enforcement
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/version-law-enforcement.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
+    with:
+      version-file: version.txt
+      version-pattern: 'Version: [0-9]+\.[0-9]+\.[0-9]+'
+      base-sha: BASESHA_PLACEHOLDER

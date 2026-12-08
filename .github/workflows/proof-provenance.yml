@@ -1,0 +1,13 @@
+name: Proof - provenance-verify
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  id-token: write
+  attestations: read
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/provenance-verify.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
+    with:
+      tag: v0.0.1-proof

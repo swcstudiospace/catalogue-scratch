@@ -1,0 +1,21 @@
+name: Proof - muse-bug-fix
+on:
+  workflow_dispatch:
+    inputs:
+      issue-number:
+        description: "Bug issue number"
+        required: true
+        type: number
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/muse-bug-fix.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
+    with:
+      issue-number: ${{ inputs.issue-number }}
+      test-command: "node fixture/test.js"
+      maintainer-confirmed: true
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}

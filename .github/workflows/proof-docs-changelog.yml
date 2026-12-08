@@ -1,0 +1,13 @@
+name: Proof - muse-docs-changelog
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/muse-docs-changelog.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
+    with:
+      from-ref: FROMSHA_PLACEHOLDER
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}

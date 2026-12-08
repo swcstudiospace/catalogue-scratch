@@ -1,0 +1,19 @@
+name: Proof - muse-feature-request
+on:
+  workflow_dispatch:
+    inputs:
+      issue-number:
+        description: "Feature issue number"
+        required: true
+        type: number
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/muse-feature-request.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
+    with:
+      issue-number: ${{ inputs.issue-number }}
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}
