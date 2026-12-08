@@ -8,7 +8,7 @@ permissions:
   attestations: read
 jobs:
   proof:
-    uses: swcstudiospace/.github/.github/workflows/provenance-verify.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
+    uses: swcstudiospace/.github/.github/workflows/provenance-verify.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
     with:
       tag: v0.0.1-proof
       expected-workflow: release.yml
