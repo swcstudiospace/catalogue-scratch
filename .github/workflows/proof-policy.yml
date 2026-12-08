@@ -8,7 +8,7 @@ permissions:
   actions: read
 jobs:
   proof:
-    uses: swcstudiospace/.github/.github/workflows/policy-as-code-check.yml@f218fa2881bd891ef50e92aa4fdfc3d6189a617b
+    uses: swcstudiospace/.github/.github/workflows/policy-as-code-check.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
     permissions:
       contents: read
       issues: write
