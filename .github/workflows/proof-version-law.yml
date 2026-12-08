@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pull-requests: read
+  pull-requests: write
 jobs:
   proof:
     uses: swcstudiospace/.github/.github/workflows/version-law-enforcement.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
