@@ -7,7 +7,7 @@ permissions:
   pull-requests: write
 jobs:
   proof:
-    uses: swcstudiospace/.github/.github/workflows/advisory-impact-analysis.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    uses: swcstudiospace/.github/.github/workflows/advisory-impact-analysis.yml@be9774f4b6605df95a46fefb23d678a6e9d7fd0c
     with:
       advisory-id: GHSA-m6qr-m48x-3xhh
       repos: '["swcstudiospace/catalogue-scratch"]'

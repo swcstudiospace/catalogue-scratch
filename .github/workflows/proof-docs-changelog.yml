@@ -6,7 +6,7 @@ permissions:
   pull-requests: write
 jobs:
   proof:
-    uses: swcstudiospace/.github/.github/workflows/muse-docs-changelog.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    uses: swcstudiospace/.github/.github/workflows/muse-docs-changelog.yml@be9774f4b6605df95a46fefb23d678a6e9d7fd0c
     with:
       from-ref: c529f5737202ca644ef74bd2f7b1094a4b0057ee
     secrets:

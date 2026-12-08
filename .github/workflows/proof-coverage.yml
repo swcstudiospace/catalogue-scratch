@@ -7,7 +7,7 @@ permissions:
   issues: write
 jobs:
   proof:
-    uses: swcstudiospace/.github/.github/workflows/coverage-delta-review.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    uses: swcstudiospace/.github/.github/workflows/coverage-delta-review.yml@be9774f4b6605df95a46fefb23d678a6e9d7fd0c
     with:
       coverage-base-path: scan-results/coverage-base.json
       coverage-head-path: scan-results/coverage-head.json

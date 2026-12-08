@@ -6,7 +6,7 @@ permissions:
   pull-requests: write
 jobs:
   proof:
-    uses: swcstudiospace/.github/.github/workflows/version-law-enforcement.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    uses: swcstudiospace/.github/.github/workflows/version-law-enforcement.yml@be9774f4b6605df95a46fefb23d678a6e9d7fd0c
     with:
       version-file: version.txt
       version-pattern: 'Version: ([0-9]+\.[0-9]+\.[0-9]+)'

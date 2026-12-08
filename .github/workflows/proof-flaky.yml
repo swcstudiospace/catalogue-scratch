@@ -8,6 +8,6 @@ permissions:
   actions: read
 jobs:
   proof:
-    uses: swcstudiospace/.github/.github/workflows/flaky-test-quarantine.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    uses: swcstudiospace/.github/.github/workflows/flaky-test-quarantine.yml@be9774f4b6605df95a46fefb23d678a6e9d7fd0c
     secrets:
       MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}
