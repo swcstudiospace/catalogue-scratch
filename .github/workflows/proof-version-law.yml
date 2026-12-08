@@ -9,6 +9,6 @@ jobs:
     uses: swcstudiospace/.github/.github/workflows/version-law-enforcement.yml@33749f0e24b6c4ef9cd352550cfe8612f50468a5
     with:
       version-file: version.txt
-      version-pattern: 'Version: [0-9]+\.[0-9]+\.[0-9]+'
+      version-pattern: 'Version: ([0-9]+\.[0-9]+\.[0-9]+)'
       pr-number: 7
       base-sha: b70e51a0048014f22cdcef604862fc2ea5206dc9
