@@ -11,4 +11,5 @@ jobs:
       version-file: version.txt
       version-pattern: 'Version: ([0-9]+\.[0-9]+\.[0-9]+)'
       pr-number: 7
+      head-sha: baf37d50f0acbed921a5272bf040cebe67c5ae93
       base-sha: b70e51a0048014f22cdcef604862fc2ea5206dc9
