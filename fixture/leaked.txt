@@ -1,0 +1,1 @@
+fixture only - canonical public example key, not a credential: AKIAIOSFODNN7EXAMPLE

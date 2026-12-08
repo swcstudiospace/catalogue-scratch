@@ -1,0 +1,21 @@
+name: Proof - muse-dependabot-fix
+on:
+  workflow_dispatch:
+    inputs:
+      pr-number:
+        description: "Dependabot PR number"
+        required: true
+        type: string
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/muse-dependabot-fix.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    with:
+      pr-number: ${{ fromJSON(inputs.pr-number) }}
+      test-command: "cd fixture && npm test"
+      setup-command: "cd fixture && npm install --no-audit --no-fund"
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}

@@ -1,0 +1,11 @@
+[{
+  "Description": "AWS access key detected",
+  "StartLine": 1,
+  "EndLine": 1,
+  "File": "fixture/leaked.txt",
+  "Commit": "c529f5737202ca644ef74bd2f7b1094a4b0057ee",
+  "RuleID": "aws-access-key",
+  "Tags": ["key", "AWS"],
+  "Secret": "AKIAIOSFODNN7EXAMPLE",
+  "Match": "AKIAIOSFODNN7EXAMPLE"
+}]

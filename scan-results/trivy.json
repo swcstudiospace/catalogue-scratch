@@ -1,0 +1,19 @@
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "fixture/Dockerfile",
+  "ArtifactType": "filesystem",
+  "Results": [{
+    "Target": "fixture/Dockerfile",
+    "Class": "config",
+    "Type": "dockerfile",
+    "Misconfigurations": [{
+      "Type": "Dockerfile Security Check",
+      "ID": "DS002",
+      "Title": "Image user should not be 'root'",
+      "Description": "Running containers as root widens the blast radius of a compromise.",
+      "Severity": "HIGH",
+      "Resolution": "Add a USER instruction with a non-root user",
+      "Status": "FAIL"
+    }]
+  }]
+}

@@ -1,0 +1,14 @@
+name: Proof - release-notes-composer
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/release-notes-composer.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    with:
+      from-ref: c529f5737202ca644ef74bd2f7b1094a4b0057ee
+      version: 1.2.0
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}

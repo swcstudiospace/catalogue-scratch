@@ -1,0 +1,14 @@
+name: Proof - licence-compliance
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/licence-compliance.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    with:
+      ecosystem: npm
+      licences-path: scan-results/licences.json
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}

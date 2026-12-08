@@ -2,5 +2,10 @@
   "name": "catalogue-proof-fixture",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "test": "node test.js" }
+  "scripts": {
+    "test": "node test.js && node version-test.js"
+  },
+  "dependencies": {
+    "lodash": "4.17.20"
+  }
 }

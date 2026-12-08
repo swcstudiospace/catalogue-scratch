@@ -1,0 +1,13 @@
+name: Proof - flaky-test-quarantine
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: read
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/flaky-test-quarantine.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}

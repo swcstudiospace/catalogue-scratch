@@ -1,0 +1,16 @@
+name: Proof - advisory-impact-analysis
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/advisory-impact-analysis.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    with:
+      advisory-id: GHSA-m6qr-m48x-3xhh
+      repos: '["swcstudiospace/catalogue-scratch"]'
+      vulnerable-symbol: cross-spawn
+      fixed-version: 7.1.2
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}

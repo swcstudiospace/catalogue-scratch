@@ -1,0 +1,5 @@
+[
+  {"name": "left-pad-fixture", "version": "1.0.0", "license": "MIT"},
+  {"name": "copyleft-fixture", "version": "2.1.0", "license": "GPL-3.0-only"},
+  {"name": "estate-fixture", "version": "0.9.0", "license": "AGPL-3.0-only"}
+]

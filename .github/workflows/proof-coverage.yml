@@ -1,0 +1,17 @@
+name: Proof - coverage-delta-review
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/coverage-delta-review.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    with:
+      coverage-base-path: scan-results/coverage-base.json
+      coverage-head-path: scan-results/coverage-head.json
+      pr-number: 7
+      base-sha: b70e51a0048014f22cdcef604862fc2ea5206dc9
+      head-sha: baf37d50f0acbed921a5272bf040cebe67c5ae93
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}

@@ -1,0 +1,19 @@
+name: Proof - ci-first-responder
+on:
+  workflow_dispatch:
+    inputs:
+      run-id:
+        description: "Failed run id to diagnose"
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+  issues: write
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/ci-first-responder.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
+    with:
+      run-id: ${{ fromJSON(inputs.run-id) }}
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}
