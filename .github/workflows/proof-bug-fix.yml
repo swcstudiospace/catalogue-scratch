@@ -17,5 +17,6 @@ jobs:
       issue-number: ${{ fromJSON(inputs.issue-number) }}
       test-command: "node fixture/test.js"
       maintainer-confirmed: true
+      max-attempts: 1
     secrets:
       MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}
