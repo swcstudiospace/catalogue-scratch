@@ -1,0 +1,16 @@
+name: Proof - supply-chain-pin-audit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+  actions: read
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/supply-chain-pin-audit.yml@f218fa2881bd891ef50e92aa4fdfc3d6189a617b
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+      actions: read

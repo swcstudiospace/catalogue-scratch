@@ -1,0 +1,18 @@
+name: Proof - policy-as-code-check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+  actions: read
+jobs:
+  proof:
+    uses: swcstudiospace/.github/.github/workflows/policy-as-code-check.yml@f218fa2881bd891ef50e92aa4fdfc3d6189a617b
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+      actions: read
+    secrets:
+      MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}

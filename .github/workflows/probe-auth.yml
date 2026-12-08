@@ -1,0 +1,13 @@
+name: Probe auth secret visibility
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Report whether MUSE_AUTH_JSON is visible (never its value)
+        env:
+          HAS: ${{ secrets.MUSE_AUTH_JSON != '' }}
+        run: echo "MUSE_AUTH_JSON visible to this repo: $HAS"
