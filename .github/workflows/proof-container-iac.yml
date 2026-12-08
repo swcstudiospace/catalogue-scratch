@@ -2,8 +2,10 @@ name: Proof - container-iac-scan-triage
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   issues: write
+  pull-requests: write
+  security-events: read
 jobs:
   proof:
     uses: swcstudiospace/.github/.github/workflows/container-iac-scan-triage.yml@252339d754f6e94ce1b890c2b4123b8732d3595b

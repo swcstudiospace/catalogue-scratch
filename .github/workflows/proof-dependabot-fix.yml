@@ -10,6 +10,7 @@ permissions:
   contents: write
   pull-requests: write
   issues: write
+  checks: read
 jobs:
   proof:
     uses: swcstudiospace/.github/.github/workflows/muse-dependabot-fix.yml@252339d754f6e94ce1b890c2b4123b8732d3595b

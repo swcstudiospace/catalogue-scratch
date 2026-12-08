@@ -2,8 +2,9 @@ name: Proof - advisory-impact-analysis
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   issues: write
+  pull-requests: write
 jobs:
   proof:
     uses: swcstudiospace/.github/.github/workflows/advisory-impact-analysis.yml@252339d754f6e94ce1b890c2b4123b8732d3595b
