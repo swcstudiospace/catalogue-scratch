@@ -16,7 +16,7 @@ jobs:
     uses: swcstudiospace/.github/.github/workflows/muse-dependabot-fix.yml@be9774f4b6605df95a46fefb23d678a6e9d7fd0c
     with:
       pr-number: ${{ fromJSON(inputs.pr-number) }}
-      test-command: "cd fixture && npm test"
-      setup-command: "cd fixture && npm install --no-audit --no-fund"
+      test-command: "cd fixture && node version-test.js"
+      setup-command: ""
     secrets:
       MUSE_AUTH_JSON: ${{ secrets.MUSE_AUTH_JSON }}
