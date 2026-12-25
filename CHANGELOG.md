@@ -6,6 +6,11 @@
 
 ## Unreleased
 
+- Record the zero-dependency plain-Node fixture decision (#5).
+- Add proof fixtures and proof workflow callers for the catalogue proofs.
+- Bump fixture version to 1.1.0.
+- Fix probe-auth workflow YAML quoting.
+
 ## 1.0.0
 
 - Initial scratch fixture.
